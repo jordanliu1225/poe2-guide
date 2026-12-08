@@ -4,12 +4,13 @@
 
 ## 開荒速查
 
-1. 用 **Shroud → Viper Strike** 伏擊，先挑物理傷害高的匕首。
-2. 拿到第三階技能寶石後加 **Pestilent Volley**，先上毒，再用飛刀擴散毒雲。
-3. 昇華先朝 **Lethal Venom**，接著朝 **Reaper’s Touch**。
-4. 完成第五、六章再進輿圖。先用能穩定通關的命運石，優先做提供核心輿圖點數的任務和要塞圖。
+1. 起手用 **暗影斗篷 → 毒蛇打擊**。彈片陷阱用來過渡，有好匕首後先養主武器。
+2. 打王用 **暗影斗篷 → 潛行中用虛空匕首疊穿刺 → 毒蛇打擊破隱**。清怪則先上毒，再靠瘟疫或 Pestilent Volley 擴散。
+3. 寶石和低階工匠石先投資毒蛇打擊，有第五階未切割技能寶石再拿詛咒者低語。前期精魂可試病疫之難。
+4. 昇華選 **Assassin**，先朝 **Lethal Venom**，接著朝 **Reaper’s Touch**。
+5. 開服前確認章節過濾器會顯示匕首底材。回城集中換裝、升寶石和清包，補等級時優先清順路藍怪。
 
-這是開服前配法。技能順序參考第一章試玩，第五、六章目前提供主線里程碑，完整天賦路線與異界強度待正式服驗證。
+前三章打法改編自惡魔貓的純匕首規劃。原文選的是滲透者，這裡採用刺客的昇華順序。章節寶石掉落和完整天賦仍待正式版驗證。第五、六章提供主線里程碑，詳細清單在 `index.html`。
 
 ## 開啟互動清單
 
@@ -21,3 +22,5 @@
 - [GGG 正式版開服 FAQ](https://store.steampowered.com/news/app/2694490/view/698783137904199598)
 - [1.0.0 英文全文與刺客昇華圖](https://metaroad.gg/poe2/news/poe2-1-0-0-full-release-patch-notes)
 - [ZiggyD 第一章試玩](https://www.youtube.com/watch?v=fzvPz29UOCs)
+- [惡魔貓 1.0 毒蛇打擊純匕首規劃](https://devilcatpoe.com/builds/demoncat-viper-strike-assassin-leveling)
+- [惡魔貓拓荒必知的 7 個技巧](https://devilcatpoe.com/starter/leveling-tips)
