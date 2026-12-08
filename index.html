@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>POE2 開荒到輿圖 計畫</title>
-<meta name="description" content="Path of Exile 2 通用版章節開荒流程 A1–A4 + 三個中章 + 輿圖(Atlas)入門">
+<title>PoE 2 1.0 刺客開荒｜毒匕首、六章主線與輿圖</title>
+<meta name="description" content="PoE 2 1.0 毒匕首刺客開荒，從技能寶石、昇華到六章主線與初階輿圖。">
 <style>
 :root{
   --bg:#0b0f14; --panel:#121821; --panel2:#182130; --line:#22303f;
@@ -79,222 +79,145 @@ a{color:var(--gold)}
 <div class="wrap">
 
 <header class="hero">
-  <h1>POE2 開荒到輿圖 計畫</h1>
-  <div class="sub">通用版(不綁定職業/build)&ensp;|&ensp;第一章~第四章 主線 + 三個中章 + <b>輿圖(Atlas)入門</b></div>
-  <div class="sub">適用版本:0.5「Return of the Ancients」&ensp;|&ensp;預計主線全破約 <b>Lv60–65</b></div>
-  <div class="progressbar"><i id="pbar"></i><span id="ptext">0 / 0</span></div>
+  <h1>PoE 2 1.0 刺客開荒</h1>
+  <div class="sub">暗影刺客（Shadow → Assassin）・毒匕首・六章主線與輿圖</div>
+  <div class="sub">正式版開服 <b><time datetime="2026-12-12T03:00:00+08:00">12 月 12 日 03:00（台灣時間）</time></b></div>
+  <div class="progressbar"><i id="pbar"></i><span id="ptext" aria-live="polite">0 / 0</span></div>
   <div class="tools">
-    <button class="ghost" id="reset">清空進度</button>
-    <span style="color:var(--dim);font-size:.8rem">進度存在這台裝置的瀏覽器裡,勾了會自動記住</span>
+    <button class="ghost" id="reset" type="button">清空進度</button>
+    <span class="note" style="color:var(--dim);font-size:.8rem">勾選進度會儲存在這台裝置的瀏覽器</span>
   </div>
 </header>
 
-<nav class="top"><div class="in">
-  <a href="#prep">準備</a>
-  <a href="#tierlist">強勢流派</a>
-  <a href="#a1">A1</a><a href="#a2">A2</a><a href="#a3">A3</a><a href="#a4">A4</a>
-  <a href="#i1">中章I</a><a href="#i2">中章II</a><a href="#i3">中章III</a>
-  <a href="#atlas">輿圖入門</a>
+<nav class="top" aria-label="攻略章節"><div class="in">
+  <a href="#assassin">刺客配法</a>
+  <a href="#prep">裝備與天賦</a>
+  <a href="#a1">A1</a><a href="#a2">A2</a><a href="#a3">A3</a><a href="#a4">A4</a><a href="#a5">A5</a><a href="#a6">A6</a>
+  <a href="#atlas">輿圖</a>
   <a href="#src">來源</a>
 </div></nav>
 
-<!-- ============ 準備 ============ -->
+<section id="assassin">
+  <h2>推薦配法 <small>Viper Strike 毒匕首</small></h2>
+  <div class="box info">
+    <p><b>先用 Shroud → Viper Strike 打伏擊。</b>第三階技能寶石拿 Pestilent Volley，先上毒、再用飛刀製造毒雲清怪。打王抓空檔上毒，移動躲招，等下一個安全窗口再補毒。用路上撿到的高物理傷害匕首就能開始。</p>
+  </div>
+  <p class="note">這是依 1.0 公告、技能資料與第一章試玩整理的開服前配法。第五、六章先列主線里程碑，技能手感、完整天賦路線與異界強度待正式服實測。</p>
+
+  <h3>技能寶石順序</h3>
+  <div class="tablebox"><table>
+    <tr><th scope="col">寶石階級</th><th scope="col">優先拿</th><th scope="col">用法</th></tr>
+    <tr><td>I</td><td><b>Shroud、Viper Strike</b></td><td>用 Shroud 進潛行，再以 Viper Strike 伏擊。離開潛行後擊殺可重置 Shroud。開場缺範圍時，用起手陷阱武器的 Shrapnel Trap 搭 Freezing Trap 過渡。</td></tr>
+    <tr><td>III</td><td><b>Pestilent Volley</b></td><td>先用 Viper Strike 上毒，再丟飛刀命中已中毒的目標。毒雲會擴散該目標當下最強的毒。清怪卡住時先檢查施放順序。</td></tr>
+    <tr><td>V／VII</td><td>Fire Trap／Whirling Blades</td><td>Fire Trap 可引爆毒雲，缺瞬間清怪傷害時再加。Whirling Blades 可作為位移選項。兩者都可等主技能成形後再切。</td></tr>
+    <tr><td>精神寶石</td><td>Plague Bearer 或 Ghost Dance</td><td>毒傷夠且想多一個範圍輸出技能時選 Plague Bearer。若先穿上成形的閃避與能量護盾裝，且進場容易掉血，可先試 Ghost Dance。</td></tr>
+  </table></div>
+
+  <h3>輔助寶石</h3>
+  <ul class="steps">
+    <li class="gem"><b>Viper Strike</b> 有 Vampirism 就先試，讓打帶跑有回復。第二個插槽可用 Corrosion 補破甲，並比較打王手感。</li>
+    <li class="gem"><b>Shroud</b> 可試 Conceal，讓伏擊更容易利用 Darkness。輔助插槽不足時優先補主攻技能。</li>
+    <li class="tip">寶石切錯可以找 The Hooded One 花金幣，把可重塑的技能或輔助寶石還原成同類型、同等級的未切割寶石。</li>
+  </ul>
+
+  <h3>刺客昇華順序</h3>
+  <ol class="plain">
+    <li><b>第一組 → Lethal Venom。</b>毒傷結算快 30%，普通毒結束時有 20% 機率以持續 20 秒的 Necrotic Poison 重新施加。Necrotic Poison 不占普通毒的疊層上限。</li>
+    <li><b>第二組 → Reaper’s Touch。</b>對傳奇敵人造成 15% 更多傷害，另有擊殺稀有或傳奇敵人後的清圖收益。無小怪的王戰以自身的上毒循環為主。</li>
+    <li><b>後續 → 優先考慮 Elusive Shade。</b>如果進出近戰常被打斷，就先評估它提供的 Into the Shadows。剩餘點數依正式版樹上的連線與實際手感調整。</li>
+  </ol>
+</section>
+
 <section id="prep">
-  <h2>開荒前必讀</h2>
-
-  <div class="box warn">
-    <b style="color:var(--amber)">通用開荒原則</b>
-    <ol class="plain" style="margin-top:8px">
-      <li>POE2 大部分死亡來自<b>元素抗性沒補滿</b>,不是輸出不夠 —— 撿裝優先看抗性/生命,其次才是傷害。</li>
-      <li>從 Lv1 開始就可以用<b>通貨交易所(Currency Exchange)</b>直接買便宜的過渡裝,不用完全靠自己撿。</li>
-      <li>第二章一拿到<b>賽克馬斯試煉</b>資格就馬上去做,兩點昇華天賦約等於 20% 左右的傷害加成,晚拿三、四章會明顯變慢。</li>
-      <li>趕路以「跟著任務目標走」為主,<b>不用打滿每張地圖</b>;白色小怪可以跳過,菁英/藍怪值得殺(經驗/掉落較好)。</li>
-      <li>第四章「統治者之殿」是<b>非線性</b>章節,8 座島嶼可自由順序探索,建議還是跟著任務標記走比較不會迷路。</li>
-      <li>三個中章(Interlude I / II / III)是<b>必經流程</b>,不是支線 —— 要走完第三個中章、跟多利亞尼對話後才會解鎖<b>地圖裝置</b>開始輿圖。</li>
-    </ol>
-  </div>
-
-  <h3>裝備檢查點(通用)</h3>
-  <div class="tablebox"><table>
-    <tr><th>等級</th><th>檢查項目</th></tr>
-    <tr><td>Lv1</td><td>先去通貨交易所看看有沒有便宜的過渡武器/戒指</td></tr>
-    <tr><td>Lv10 前</td><td>補上跑速鞋(Runn/rint 詞綴),之後每次換鞋都要留意跑速</td></tr>
-    <tr><td>Lv16 / 33 / 46</td><td>跑速鞋詞綴等級門檻,記得更新</td></tr>
-    <tr><td>Lv20 起</td><td>優先把<b>元素抗性補到接近上限</b>(75%),其次補生命/能量護盾</td></tr>
-    <tr><td>Lv40 起(A3~A4)</td><td>藥劑(Flask)升級到對應階級,武器插入符文(Rune)補傷害</td></tr>
-    <tr><td>Lv60(進輿圖前)</td><td>三抗盡量補滿、生命/護盾拉高,再進第一張地圖</td></tr>
-  </table></div>
-
-  <h3>昇華試煉一覽</h3>
-  <div class="tablebox"><table>
-    <tr><th>試煉</th><th>地點</th><th>取得內容</th></tr>
-    <tr><td>賽克馬斯試煉</td><td>第二章</td><td>第一次昇華(2 個昇華天賦點)</td></tr>
-    <tr><td>混沌試煉</td><td>第三章</td><td>第二次昇華(再 2 點)</td></tr>
-  </table></div>
-  <p class="note">兩個試煉都是機制型迷宮(獻祭/風險-報酬選擇),第一次玩建議先求穩過關,別為了獎勵箱硬拚。</p>
+  <h2>裝備與天賦</h2>
+  <ul class="steps">
+    <li class="tip"><b>武器。</b>同階先比匕首的物理傷害與攻速，再留意命中。Viper Strike 可用雙匕首讓兩把武器各自命中、增加這個技能的毒上限。副手太弱時先用手上最好的匕首，等撿到第二把好武器再換。</li>
+    <li class="tip"><b>防具。</b>鞋優先跑速，其他部位找生命、元素抗性，再用閃避或閃避／能量護盾底材。進輿圖前三元素抗性盡量補至 75%，再逐步補混沌抗性。</li>
+    <li class="tip"><b>天賦。</b>先走起點附近能提升匕首攻擊、毒傷或伏擊的節點，穿插命中和防禦。1.0 拿掉天賦樹上多數暴擊率來源，這條路線靠 Viper Strike 自帶的中毒起步。</li>
+    <li class="tip"><b>卡王時。</b>打太慢先換匕首、升 Viper Strike。容易暴斃先補抗性、生命與藥劑，並用 1.0 的死亡回顧看傷害來源。一輪上完毒就移動，留 Shroud 或位移給下一個安全窗口。</li>
+  </ul>
 </section>
 
-<!-- ============ 強勢流派 ============ -->
-<section id="tierlist">
-  <h2>強勢流派 <small>0.5.4 / 0.5.5 開季 Tierlist</small></h2>
-
-  <div class="box info">
-    <b style="color:var(--blue)">資料來源說明</b>
-    <p class="note" style="margin-top:6px">整理自中文 POE2 實況社群持續維護的開季 Tierlist(作者:惡魔貓和糖吉和點點 DevilCatwith2cats,跨多位實況主蒐集)。表格原文附註:<b>0.5.5 版本幾乎沒有平衡改動</b>,強的流派從 0.5.4 一路強到現在,所以這份榜單對 0.5.4 同樣適用。此榜單只考慮「較少依賴交易、靠自己開荒到第二天灰燼仲裁者」的強度,未必反映極後期強度。</p>
-  </div>
-
-  <h3>T1 流派(最強檔,排序不代表強度差異)</h3>
-  <div class="tablebox"><table>
-    <tr><th>流派</th><th>職業</th></tr>
-    <tr><td>迴旋擊(Whirling Assault,空洞型態/Hollow Form)</td><td><b style="color:var(--amber)">武聖</b>(武僧)</td></tr>
-    <tr><td>手榴彈流(純手榴彈 / 轉電弧圖騰)</td><td><b style="color:var(--amber)">古靈</b>(傭兵)</td></tr>
-    <tr><td>火燒連營(Flameblast,含混沌版)</td><td><b style="color:var(--amber)">古靈</b>(傭兵)</td></tr>
-    <tr><td>新星火花(Nova/Spark)</td><td><b style="color:var(--amber)">古靈</b>(傭兵)</td></tr>
-    <tr><td>旋風(Twister)</td><td><b style="color:var(--amber)">古靈</b>(傭兵)/ <b style="color:var(--amber)">靈魂行者</b>(女巫)</td></tr>
-    <tr><td>沙召喚</td><td><b style="color:var(--amber)">門徒</b>(女巫・夏烏拉系)</td></tr>
-    <tr><td>恐怖之柱圖騰(Grim Pillar Totem)</td><td><b style="color:var(--amber)">神諭者</b>(德魯伊)</td></tr>
-    <tr><td>毒箭</td><td><b style="color:var(--amber)">夏烏拉武僧</b>(武僧)</td></tr>
-    <tr><td>旋風/噴油龍</td><td>傭兵/獵人遊俠/武僧皆可玩(跨職業共通機制)</td></tr>
-  </table></div>
-  <p class="note">目前公認<b style="color:var(--amber)">最強單一 build 是武聖迴旋擊</b>(Whirling Assault Martial Artist),靠 Hollow Form 分身連動爆發單體傷害。</p>
-
-  <h3>T2 流派(強力可靠,略遜 T1)</h3>
-  <div class="tablebox"><table>
-    <tr><th>流派</th><th>職業</th></tr>
-    <tr><td>盾牆(Shield Wall)</td><td>泰坦(戰士)</td></tr>
-    <tr><td>屍術矢召喚</td><td>古靈(傭兵)</td></tr>
-    <tr><td>植物法術</td><td>巫妖(女巫)</td></tr>
-    <tr><td>燃燒軍團大象(Infernal Legion)</td><td>通用</td></tr>
-    <tr><td>法術圖騰(Spell Totem)</td><td>通用</td></tr>
-    <tr><td>動物園召喚(Beast Master)</td><td>靈魂行者(女巫)</td></tr>
-    <tr><td>毒弓</td><td>追獵者(遊俠)</td></tr>
-    <tr><td>冰射狙擊(Ice Shot)</td><td>銳眼(遊俠)</td></tr>
-  </table></div>
-
-  <p class="note">版本更新後強度會變動,建議搭配 <a href="https://poe2db.tw/tw/Version_0.5.5" target="_blank">poe2db.tw 版本異動記錄</a>一起看。</p>
-</section>
-
-<!-- ============ A1 ============ -->
 <section id="a1">
-  <h2>第一章 <small>約 Lv1 → Lv15</small><span class="chip"></span></h2>
+  <h2>第一章 <small>從 Shroud 與 Viper Strike 起手</small><span class="chip"></span></h2>
   <ul class="steps">
-    <li class="step" data-k="a1-1"><label><input type="checkbox"><span class="tx">開場擊敗<em class="bs">Beira of the Rotten Pack</em> → 取得永久 <b>+10% 冰冷抗性</b>加成</span></label></li>
-    <li class="step" data-k="a1-2"><label><input type="checkbox"><span class="tx">跟著主線任務推進,順路清野外的<b>菁英/命名怪</b>換取裝備與天賦點</span></label></li>
-    <li class="step" data-k="a1-3"><label><input type="checkbox"><span class="tx">完成 <b>The Crowbell</b> 與 <b>Freythorn</b> 支線任務 → 各取得 <b>+2 額外天賦點</b></span></label></li>
-    <li class="step" data-k="a1-4"><label><input type="checkbox"><span class="tx">開通<b>回收台(Salvage Bench)</b>,之後不用的裝備都拿去分解換工藝材料</span></label></li>
-    <li class="gem">Lv10 前把藥劑升到 <b>Greater</b> 階級,武器/防具留意跑速鞋詞綴</li>
-    <li class="step" data-k="a1-5"><label><input type="checkbox"><span class="tx">擊敗<em class="bs">Count Ogham</em> → 第一章結束</span></label></li>
+    <li class="step" data-k="a1-shadow"><label><input type="checkbox"><span class="tx">選 <b>Shadow</b>，取得 <b>Shroud</b> 與 <b>Viper Strike</b>。用 Shroud 伏擊接 Viper Strike 打稀有怪。</span></label></li>
+    <li class="step" data-k="a1-1"><label><input type="checkbox"><span class="tx">在 Clearfell 擊敗 <em class="bs">Beira of the Rotten Pack</em>，拿永久 <b>+10% 冰冷抗性</b>。</span></label></li>
+    <li class="step" data-k="a1-passives"><label><input type="checkbox"><span class="tx">在 Hunting Grounds 打 <b>The Crowbell</b>，並在 Ogham Farmlands 找 <b>Una’s Lute</b>，各拿 2 點武器套組天賦點。玩保留技能的話可順路打 Freythorn 的 King in the Mists 拿精神。</span></label></li>
+    <li class="step" data-k="a1-4"><label><input type="checkbox"><span class="tx">在 Clearfell 治療 <b>The Hooded One</b> 後找 Renly 接 <b>Finding the Forge</b>，完成以開通回收台。</span></label></li>
+    <li class="step" data-k="a1-volley"><label><input type="checkbox"><span class="tx">取得第三階技能寶石時切 <b>Pestilent Volley</b>，練習先上毒再丟飛刀。</span></label></li>
+    <li class="step" data-k="a1-5"><label><input type="checkbox"><span class="tx">補冰抗與藥劑，擊敗 <em class="bs">Count Geonor</em> 後進入第二章。</span></label></li>
   </ul>
 </section>
 
-<!-- ============ A2 ============ -->
 <section id="a2">
-  <h2>第二章 <small>約 Lv15 → Lv28</small><span class="chip"></span></h2>
+  <h2>第二章 <small>拿第一次昇華</small><span class="chip"></span></h2>
   <ul class="steps">
-    <li class="trial"><b>賽克馬斯試煉</b>一解鎖就去做,拿到第一次昇華(2 昇華天賦點)</li>
-    <li class="step" data-k="a2-1"><label><input type="checkbox"><span class="tx">擊敗<em class="bs">Kabala</em> → 取得 <b>+2 天賦點</b></span></label></li>
-    <li class="step" data-k="a2-2"><label><input type="checkbox"><span class="tx">啟動 <b>Sisters of Garukhan</b> 神龕 → 取得永久 <b>+10% 閃電抗性</b></span></label></li>
-    <li class="gem">面對 <b>Jamanra</b> 之前,藥劑先升到 <b>Colossal</b> 階級再開打</li>
-    <li class="step" data-k="a2-3"><label><input type="checkbox"><span class="tx">擊敗<em class="bs">Jamanra</em>(0.5 版已與 Dreadnought 王座同場,不用再進 Vanguard 副本) → 第二章結束</span></label></li>
+    <li class="step" data-k="a2-trial"><label><input type="checkbox"><span class="tx">從 <b>Balbala</b> 取得試煉資格後完成<b>賽克馬斯試煉</b>，選刺客並朝 <b>Lethal Venom</b> 點。Rattlecage 首殺會掉未切割精神寶石。1.0 中 Ward 承受的傷害也會扣榮譽。</span></label></li>
+    <li class="step" data-k="a2-1"><label><input type="checkbox"><span class="tx">在 Keth 擊敗 <em class="bs">Kabala</em>，拿 2 點武器套組天賦點。</span></label></li>
+    <li class="step" data-k="a2-2"><label><input type="checkbox"><span class="tx">在 Spires of Deshar 啟動 <b>Sisters of Garukhan</b> 神龕，拿永久 <b>+10% 閃電抗性</b>。</span></label></li>
+    <li class="step" data-k="a2-3"><label><input type="checkbox"><span class="tx">打 <em class="bs">Jamanra</em> 前補閃電抗性、換匕首並更新藥劑。打完進第三章。</span></label></li>
   </ul>
 </section>
 
-<!-- ============ A3 ============ -->
 <section id="a3">
-  <h2>第三章 <small>約 Lv28 → Lv40</small><span class="chip"></span></h2>
+  <h2>第三章 <small>補精神與第二次昇華</small><span class="chip"></span></h2>
   <ul class="steps">
-    <li class="trial"><b>混沌試煉</b>解鎖後去做,拿到第二次昇華(再 2 昇華天賦點,累計 4 點)</li>
-    <li class="step" data-k="a3-1"><label><input type="checkbox"><span class="tx">擊敗<em class="bs">Ignagduk</em> → 取得永久 <b>+30 精神(Spirit)</b></span></label></li>
-    <li class="step" data-k="a3-2"><label><input type="checkbox"><span class="tx">完成 <b>Azak Bog</b> 儀式支線 → 取得永久加成</span></label></li>
-    <li class="step" data-k="a3-3"><label><input type="checkbox"><span class="tx">留意隱藏商人 <b>Gwendolyn Albright</b> 與 <b>Sebastian Carroway</b>,常有高品質裝備可買</span></label></li>
-    <li class="step" data-k="a3-4"><label><input type="checkbox"><span class="tx">推進主線至第三章結尾 Boss → 第三章結束(約 Lv40)</span></label></li>
+    <li class="step" data-k="a3-1"><label><input type="checkbox"><span class="tx">擊敗 <em class="bs">Ignagduk</em>，拿永久 <b>+30 精神（Spirit）</b>。</span></label></li>
+    <li class="step" data-k="a3-rewards"><label><input type="checkbox"><span class="tx">順路找 <b>Blackjaw</b> 拿火抗，打 <b>Mighty Silverfist</b> 並交 <b>Sacrificial Heart</b> 拿天賦點。</span></label></li>
+    <li class="step" data-k="a3-trial"><label><input type="checkbox"><span class="tx">完成<b>混沌試煉</b>拿第二組昇華點，朝 <b>Reaper’s Touch</b> 點。</span></label></li>
+    <li class="step" data-k="a3-4"><label><input type="checkbox"><span class="tx">完成第三章主線並擊敗 <b>Doryani</b>，前往第四章。</span></label></li>
   </ul>
 </section>
 
-<!-- ============ A4 ============ -->
 <section id="a4">
-  <h2>第四章 <small>統治者之殿・非線性 8 島 → 約 Lv45–55</small><span class="chip"></span></h2>
+  <h2>第四章 <small>Kingsmarch 與群島</small><span class="chip"></span></h2>
   <ul class="steps">
-    <li class="step" data-k="a4-1"><label><input type="checkbox"><span class="tx">本章<b>非線性</b>,8 座島嶼可自由順序探索;主線圍繞取得 <b>Third Edict</b> 武器展開,建議跟著任務標記走</span></label></li>
-    <li class="step" data-k="a4-2"><label><input type="checkbox"><span class="tx">完成 <b>Whakapanu Island</b> → 解鎖<b>交易(Trading)</b>機制</span></label></li>
-    <li class="step" data-k="a4-3"><label><input type="checkbox"><span class="tx">收集各島嶼支線獎勵(天賦點/永久加成),不用強求全清,優先跟主線目標同路的</span></label></li>
-    <li class="step" data-k="a4-4"><label><input type="checkbox"><span class="tx">完成第四章結尾流程,前往<b>荷爾頓(Holten)</b> → 進入中章 I</span></label></li>
+    <li class="step" data-k="a4-1"><label><input type="checkbox"><span class="tx">從 Kingsmarch 出發，依任務標記推進各島與 <b>Third Edict</b> 主線。</span></label></li>
+    <li class="step" data-k="a4-3"><label><input type="checkbox"><span class="tx">用世界地圖的任務圖示回收順路的天賦點與永久加成。換下低物傷匕首並補齊元素抗性。</span></label></li>
+    <li class="step" data-k="a4-to-a5"><label><input type="checkbox"><span class="tx">完成第四章主線，在 Kingsmarch 依任務指引啟程前往第五章。</span></label></li>
   </ul>
 </section>
 
-<!-- ============ 中章 I ============ -->
-<section id="i1">
-  <h2>中章 I <small>荷爾頓 · 約 Lv50–55</small><span class="chip"></span></h2>
+<section id="a5">
+  <h2>第五章 <small>Oriath</small><span class="chip"></span></h2>
   <ul class="steps">
-    <li class="step" data-k="i1-1"><label><input type="checkbox"><span class="tx">回到 <b>荷爾頓(Holten)</b>,與 <b>Renly</b> 一起處理當地的腐化事件</span></label></li>
-    <li class="step" data-k="i1-2"><label><input type="checkbox"><span class="tx">完成本中章目標 → 取得永久加成(如 <b>+5% 最大生命</b>等)→ 進入中章 II</span></label></li>
+    <li class="step" data-k="a5-main"><label><input type="checkbox"><span class="tx">沿任務標記走 <b>Oriath</b> 的主線。留意地圖上的額外頭目與永久加成圖示。</span></label></li>
+    <li class="step" data-k="a5-gear"><label><input type="checkbox"><span class="tx">如果頭目要打很多輪，先更新匕首與主攻寶石。如果常被近戰懲罰，保留 Shroud 做位移，利用毒傷在走位時繼續輸出。</span></label></li>
   </ul>
 </section>
 
-<!-- ============ 中章 II ============ -->
-<section id="i2">
-  <h2>中章 II <small>瓦斯提里沙漠 · 約 Lv55–58</small><span class="chip"></span></h2>
+<section id="a6">
+  <h2>第六章 <small>完成戰役</small><span class="chip"></span></h2>
   <ul class="steps">
-    <li class="step" data-k="i2-1"><label><input type="checkbox"><span class="tx">進入 <b>瓦斯提里沙漠(Vastiri Desert)</b>,協助 <b>Asala</b> 完成 <b>Gifting of Water</b> 儀式</span></label></li>
-    <li class="step" data-k="i2-2"><label><input type="checkbox"><span class="tx">找到失蹤的 <b>Sel Khari</b> → 完成本中章目標 → 進入中章 III</span></label></li>
+    <li class="step" data-k="a6-main"><label><input type="checkbox"><span class="tx">打完第六章主線，完成終局引導後開啟輿圖。</span></label></li>
+    <li class="step" data-k="a6-gear"><label><input type="checkbox"><span class="tx">進輿圖前確認三元素抗性、生命、藥劑與備用命運石。還差抗性時先換好生存裝再提高地圖難度。</span></label></li>
   </ul>
 </section>
 
-<!-- ============ 中章 III ============ -->
-<section id="i3">
-  <h2>中章 III <small>瓦爾山中密庫 · 約 Lv58–65</small><span class="chip"></span></h2>
-  <ul class="steps">
-    <li class="step" data-k="i3-1"><label><input type="checkbox"><span class="tx">與 <b>多利亞尼(Doryani)</b> 合作,執行前往瓦爾山中密庫(Vaal mountain vault)的計畫</span></label></li>
-    <li class="step" data-k="i3-2"><label><input type="checkbox"><span class="tx">完成本中章結尾流程(約 Lv60–65)</span></label></li>
-    <li class="step" data-k="i3-3"><label><input type="checkbox"><span class="tx"><b class="bd t">關鍵</b>與多利亞尼對話 → 解鎖<b>地圖裝置(Map Device)</b> → 主線 + 中章全部結束,正式進入輿圖(Atlas)endgame</span></label></li>
-  </ul>
-  <p class="note">地圖裝置一定要走完三個中章才會解鎖,不是打完第四章就有 —— 別在第四章結尾找不到地圖裝置而卡關。</p>
-</section>
-
-<!-- ============ 輿圖入門 ============ -->
 <section id="atlas">
-  <h2>輿圖(Atlas)入門 <small>0.5 版 endgame</small></h2>
-
-  <div class="box info">
-    <b style="color:var(--blue)">0.5 版重做重點</b>
-    <p class="note" style="margin-top:6px">0.5 版把舊版漫無目的的圖表刷刷重做成圍繞 <b>大師(Masters)</b>、<b>命運石(Waystones)</b>、<b>要塞(Fortress)</b> 與兩隻終局頭目的結構化系統,新手照下面順序走就不會迷路。</p>
-  </div>
-
-  <h3>基本流程</h3>
+  <h2>輿圖入門 <small>1.0 核心輿圖樹</small><span class="chip"></span></h2>
   <ul class="steps">
-    <li class="step" data-k="atlas-1"><label><input type="checkbox"><span class="tx">取得的<b>命運石(Waystone)</b>要先<b>鑑定</b>才能丟進地圖裝置使用,鑑定工具記得常備</span></label></li>
-    <li class="step" data-k="atlas-2"><label><input type="checkbox"><span class="tx">命運石是<b>消耗品鑰匙</b>,決定該張地圖的難度與獎勵,階級(Tier)越高越危險但回報越好</span></label></li>
-    <li class="step" data-k="atlas-3"><label><input type="checkbox"><span class="tx">前期天賦點(前 30–40 點)優先點<b>中性節點</b>(命運石產出、掉落倍率),不要一開始就 all-in 某個特定聯盟機制</span></label></li>
-    <li class="step" data-k="atlas-4"><label><input type="checkbox"><span class="tx">保持手上有足夠<b>安全庫存的命運石</b>再繼續刷圖 —— 石頭見底就等於停機,是新手最常見的失誤</span></label></li>
-    <li class="step" data-k="atlas-5"><label><input type="checkbox"><span class="tx">優先做<b>頭目地圖(Boss maps)</b>:幾乎保證回收等於或超過投入階級的命運石,值得規劃路線繞過去打</span></label></li>
-    <li class="step" data-k="atlas-6"><label><input type="checkbox"><span class="tx"><b>圖版(Tablets)</b>可以疊加在你的輿圖區域上強化地圖,跟你主刷的機制搭配可以讓產出翻倍</span></label></li>
+    <li class="step" data-k="atlas-2"><label><input type="checkbox"><span class="tx">從能穩定通關的低階<b>命運石（Waystone）</b>開始。地圖詞綴太吃力就降階或換一顆。</span></label></li>
+    <li class="step" data-k="atlas-1-0-points"><label><input type="checkbox"><span class="tx">沿任務推進並優先打<b>要塞內有圖示的地圖</b>，它們和任務目標提供核心輿圖點數。1.0 核心樹點滿需 <b>75 點</b>。</span></label></li>
+    <li class="step" data-k="atlas-4"><label><input type="checkbox"><span class="tx">保留幾顆低階命運石當備用，能連續穩定通關再升階。</span></label></li>
+    <li class="step" data-k="atlas-conquerors"><label><input type="checkbox"><span class="tx">玩 <b>Conquerors of Wraeclast</b> 時，跟著聯盟任務招兵、建立要塞，之後可交給指揮官部隊與命運石，讓他們替你推進。</span></label></li>
   </ul>
-
-  <h3>刷經驗值 / 練等技巧</h3>
-  <div class="tablebox"><table>
-    <tr><th>技巧</th><th>說明</th></tr>
-    <tr><td>貼近怪物等級</td><td>地圖等級跟角色等級差太多,經驗值會被懲罰,盡量選接近自己等級的地圖</td></tr>
-    <tr><td>不要死</td><td>死亡會扣<b>經驗條 10%</b>,穩定比極限速刷更划算</td></tr>
-    <tr><td>不要無腦全清</td><td>殺菁英/藍怪拿經驗,散落的白怪可以跳過不用特地繞路</td></tr>
-    <tr><td>Untainted Paradise</td><td>T14 傳奇地圖,經驗加成約 <b>300–400%</b>,Lv80–92 階段推薦優先刷這張衝級</td></tr>
-  </table></div>
-  <p class="note">以上為概略入門原則;實際輿圖天賦點法與聯盟機制每個賽季/版本都會調整,詳細請對照下方來源連結的最新內容。</p>
 </section>
 
-<!-- ============ 來源 ============ -->
 <section id="src">
   <h2>來源</h2>
-  <p class="note">本頁為個人開荒筆記整理,彙整自以下英文攻略(通用版,未綁定特定職業/build),著作權歸原作者所有:</p>
-  <a class="btnlink" href="https://domistae.github.io/poe2-leveling/poe2_leveling_guide.html" target="_blank">domistae — PoE2 Leveling Guide 0.5(互動式章節 Checklist)</a>
-  <a class="btnlink" href="https://maxroll.gg/poe2/getting-started/comprehensive-league-start-leveling-guide" target="_blank">Maxroll.gg — Comprehensive League Start Leveling Guide</a>
-  <a class="btnlink" href="https://timesaver.gg/blog/poe2-leveling-guide" target="_blank">Timesaver.gg — PoE2 Leveling Guide</a>
-  <a class="btnlink" href="https://neonsect.com/path-of-exile-2/poe2-campaign-route-guide/" target="_blank">Neonsect — PoE2 Campaign Route Guide</a>
-  <a class="btnlink" href="https://uploot.net/poe2-endgame-atlas-guide/" target="_blank">Uploot — PoE2 Endgame Atlas Guide(Patch 0.5)</a>
-  <a class="btnlink" href="https://www.youtube.com/watch?v=tjYR8vWCW-M" target="_blank">惡魔貓和糖吉和點點 DevilCatwith2cats — 0.5.5開季強度Tierlist影片</a>
+  <a class="btnlink" href="https://pathofexile2.com/news/683">GGG 1.0.0 官方更新公告</a>
+  <a class="btnlink" href="https://store.steampowered.com/news/app/2694490/view/698783137904199598">GGG 正式版開服 FAQ</a>
+  <a class="btnlink" href="https://metaroad.gg/poe2/news/poe2-1-0-0-full-release-patch-notes">1.0.0 英文全文與刺客昇華圖</a>
+  <a class="btnlink" href="https://www.youtube.com/watch?v=fzvPz29UOCs">ZiggyD 第一章試玩</a>
+  <a class="btnlink" href="https://poe2db.tw/us/Viper_Strike">PoE2DB Viper Strike</a>
+  <a class="btnlink" href="https://poe2db.tw/us/Pestilent_Volley">PoE2DB Pestilent Volley</a>
+  <a class="btnlink" href="https://poe2.evergamer.com/leveling-guide">前四章永久獎勵參考</a>
 </section>
 
 <footer>
-  <p>本頁僅為個人開荒筆記整理,非官方內容,版本更新後部分細節可能過期,請以遊戲內實際狀況為準。</p>
+  <p>最後核對 2026 年 12 月 8 日 · 適用 1.0.0 正式版開荒</p>
 </footer>
 
 </div>
@@ -320,7 +243,7 @@ a{color:var(--gold)}
     var total=steps.length;
     var pct=total?Math.round(done/total*100):0;
     document.getElementById('pbar').style.width=pct+'%';
-    document.getElementById('ptext').textContent=done+' / '+total+'('+pct+'%)';
+    document.getElementById('ptext').textContent=done+' / '+total+'（'+pct+'%）';
     document.querySelectorAll('section').forEach(function(sec){
       var chip=sec.querySelector('h2 .chip'); if(!chip)return;
       var ss=sec.querySelectorAll('li.step'); if(!ss.length){chip.remove();return}
