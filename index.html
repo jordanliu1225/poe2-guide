@@ -31,6 +31,7 @@ nav.top .in::-webkit-scrollbar{display:none}
 nav.top a{color:var(--dim);text-decoration:none;font-size:.88rem;padding:4px 10px;border-radius:6px;white-space:nowrap;border:1px solid transparent}
 nav.top a:hover{color:var(--gold);border-color:var(--line)}
 section{margin-top:34px;scroll-margin-top:64px}
+h3[id]{scroll-margin-top:64px}
 h2{color:var(--gold);font-size:1.3rem;border-left:4px solid var(--gold-dim);padding-left:12px;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
 h2 small{color:var(--dim);font-size:.85rem;font-weight:400}
 h2 .chip{margin-left:auto;font-size:.78rem;color:var(--dim);border:1px solid var(--line);border-radius:20px;padding:1px 10px;font-weight:400}
@@ -91,6 +92,7 @@ a{color:var(--gold)}
 
 <nav class="top" aria-label="攻略章節"><div class="in">
   <a href="#assassin">刺客配法</a>
+  <a href="#dagger-start">匕首開荒流程</a>
   <a href="#prep">裝備與天賦</a>
   <a href="#tips">拓荒技巧</a>
   <a href="#a1">A1</a><a href="#a2">A2</a><a href="#a3">A3</a><a href="#a4">A4</a><a href="#a5">A5</a><a href="#a6">A6</a>
@@ -103,9 +105,10 @@ a{color:var(--gold)}
   <div class="box info">
     <p><b>主力用毒蛇打擊（Viper Strike），起手彈片陷阱只過渡。</b>有好匕首就把強化資源集中給匕首。打王是暗影斗篷（Shroud）→ 虛空匕首（Ethereal Knives）疊穿刺 → 毒蛇打擊破隱。清怪先用瘟疫（Contagion）擴散，後續可加 Pestilent Volley。</p>
   </div>
-  <p class="note">前三章的純匕首節奏參考惡魔貓原文。原文的昇華是滲透者（Infiltrator），這份開荒走刺客（Assassin）。原文還在審稿，寶石掉落和連線以正式版為準。 <a href="https://devilcatpoe.com/builds/demoncat-viper-strike-assassin-leveling">惡魔貓純匕首原文</a></p>
+  <p class="note">惡魔貓的純匕首規劃目前寫到第三章，原文選滲透者（Infiltrator），首組昇華走 Expert Planning 取得冷卻回復與額外使用次數。你的角色走刺客（Assassin），可沿用匕首操作與拿寶石的路線。 <a href="https://devilcatpoe.com/builds/demoncat-viper-strike-assassin-leveling">惡魔貓純匕首原文</a></p>
 
-  <h3>技能寶石順序</h3>
+  <h3 id="dagger-start">純匕首開荒流程</h3>
+  <p class="note">寶石先升毒蛇打擊，再升虛空匕首、夜之刃和暗影斗篷。夜之刃可依清怪手感跳過。章節勾選 <a href="#a1">第一章</a> · <a href="#a2">第二章</a> · <a href="#a3">第三章</a></p>
   <div class="tablebox"><table>
     <tr><th scope="col">何時拿</th><th scope="col">技能</th><th scope="col">怎麼用</th></tr>
     <tr><td>第一章起手</td><td><b>暗影斗篷、毒蛇打擊</b></td><td>優先升毒蛇打擊。初期用起手陷阱武器的彈片陷阱鋪穿刺，有好匕首後再把資源集中給匕首。</td></tr>
@@ -117,23 +120,24 @@ a{color:var(--gold)}
 
   <h3>清怪與打王</h3>
   <ul class="steps">
-    <li class="gem"><b>清怪。</b>暗影斗篷進潛行 → 毒蛇打擊上毒 → 對還活著的中毒怪補瘟疫或 Pestilent Volley。破隱後的擊殺可重置暗影斗篷。只用暗影斗篷趕路時，接近下一團前可先主動破隱。</li>
-    <li class="gem"><b>打王。</b>起手階段可先用彈片陷阱鋪穿刺。拿到虛空匕首後，等王出招空檔再用暗影斗篷 → 潛行中用虛空匕首 → 毒蛇打擊帶出穿刺並上毒 → 走位等下一輪。</li>
+    <li class="gem"><b>清怪。</b>暗影斗篷進潛行 → 毒蛇打擊上毒 → 對還活著的中毒怪補瘟疫或 Pestilent Volley。破隱後的擊殺可重置暗影斗篷。斗篷只拿來趕路時，主動破隱讓冷卻繼續跑。</li>
+    <li class="gem"><b>打王。</b>開打前先用彈片陷阱鋪穿刺，開斗篷後以毒蛇打擊伏擊。下一輪等出招空檔，進潛行後先用虛空匕首補穿刺，再用毒蛇打擊破隱。小怪少的王戰要留時間走位與等冷卻。</li>
   </ul>
 
   <h3>第一到三章輔助寶石</h3>
   <div class="tablebox"><table>
     <tr><th scope="col">技能</th><th scope="col">先裝什麼</th></tr>
-    <tr><td>毒蛇打擊</td><td>物理底匕首先試野性殘暴（Brutality）與衰敗（Corrosion）。有低階工匠石先開主攻插槽，再試致命毒藥（Deadly Poison）。若武器或飾品已有大量元素點傷，用技能面板比較裝上野性殘暴前後的傷害。</td></tr>
-    <tr><td>虛空匕首／夜之刃</td><td>毒蛇打擊若沒吃到野性殘暴的收益，可把它優先給虛空匕首。若夜之刃已能清群怪，再試野性殘暴搭 Vampirism。</td></tr>
+    <tr><td>毒蛇打擊</td><td>物理底匕首先試野性殘暴（Brutality）和衰敗（Corrosion）。第一顆低階工匠石給這招，再試致命毒藥（Deadly Poison）。手上有明顯的元素點傷時，對照裝入野性殘暴前後的面板及打怪手感，也可把它挪給虛空匕首。</td></tr>
+    <tr><td>虛空匕首</td><td>有合適的輔助再配野性殘暴，支援潛行中的穿刺循環。</td></tr>
+    <tr><td>夜之刃</td><td>伏擊能一輪清怪時，試野性殘暴搭吸血鬼之觸（Vampirism）。打王維持毒蛇打擊。</td></tr>
     <tr><td>暗影斗篷</td><td>先試 Conceal，等有空位再看恢復（Second Wind）的冷卻代價合不合手感。</td></tr>
   </table></div>
   <p class="note">寶石切錯可以找 The Hooded One 花金幣重塑可重塑的技能或輔助寶石。</p>
 
   <h3>刺客昇華順序</h3>
   <ol class="plain">
-    <li><b>第一組 → Lethal Venom。</b>毒傷結算快 30%，普通毒結束時有 20% 機率以持續 20 秒的 Necrotic Poison 重新施加。Necrotic Poison 不占普通毒的疊層上限。</li>
-    <li><b>第二組 → Reaper’s Touch。</b>對傳奇敵人造成 15% 更多傷害，另有擊殺稀有或傳奇敵人後的清圖收益。無小怪的王戰以自身的上毒循環為主。</li>
+    <li><b>第一組 → Lethal Venom。</b>強化毒傷結算，讓到期的普通毒有機會轉為 Necrotic Poison。12 月 11 日釋出的天賦資料與早期預覽有差異，點之前看遊戲內提示。若仍限制同一目標只能有一層普通毒，加普通毒上限的輔助就先留給其他配法。</li>
+    <li><b>第二組 → Reaper’s Touch。</b>提供對高稀有度敵人的傷害與擊殺後的清圖收益。無小怪的王戰以自身上毒循環為主。</li>
     <li><b>後續 → 優先考慮 Elusive Shade。</b>如果進出近戰常被打斷，就先評估它提供的 Into the Shadows。剩餘點數依正式版樹上的連線與實際手感調整。</li>
   </ol>
 </section>
@@ -141,7 +145,7 @@ a{color:var(--gold)}
 <section id="prep">
   <h2>裝備與天賦</h2>
   <ul class="steps">
-    <li class="tip"><b>武器。</b>同階先比匕首的物理傷害與攻速，再留意命中。Viper Strike 可用雙匕首讓兩把武器各自命中、增加這個技能的毒上限。副手太弱時先用手上最好的匕首，等撿到第二把好武器再換。</li>
+    <li class="tip"><b>武器。</b>同階先比匕首的物理傷害與攻速，再留意命中。Viper Strike 雙持時兩把武器會分別命中，技能本身可增加毒上限。若昇華提示另有上毒限制，以遊戲內效果為準。副手太弱時先用手上最好的匕首，等撿到第二把好武器再換。</li>
     <li class="tip"><b>防具。</b>鞋優先跑速，其他部位找生命、元素抗性，再用閃避或閃避／能量護盾底材。進輿圖前三元素抗性盡量補至 75%，再逐步補混沌抗性。</li>
     <li class="tip"><b>天賦。</b>先走起點附近能提升匕首攻擊、毒傷或伏擊的節點，穿插命中和防禦。1.0 拿掉天賦樹上多數暴擊率來源，這條路線靠 Viper Strike 自帶的中毒起步。</li>
     <li class="tip"><b>卡王時。</b>打太慢先換匕首、升 Viper Strike。容易暴斃先補抗性、生命與藥劑，並用 1.0 的死亡回顧看傷害來源。一輪上完毒就移動，留 Shroud 或位移給下一個安全窗口。</li>
@@ -162,13 +166,16 @@ a{color:var(--gold)}
 <section id="a1">
   <h2>第一章 <small>從 Shroud 與 Viper Strike 起手</small><span class="chip"></span></h2>
   <ul class="steps">
-    <li class="step" data-k="a1-shadow"><label><input type="checkbox"><span class="tx">選 <b>Shadow</b>，拿到<b>暗影斗篷（Shroud）</b>與<b>毒蛇打擊（Viper Strike）</b>。打不動稀有怪時先用起手彈片陷阱鋪穿刺，再伏擊。</span></label></li>
+    <li class="step" data-k="a1-shadow"><label><input type="checkbox"><span class="tx">河岸拿暗影斗篷和起手陷阱武器，進城從倫利（Renly）取得第一顆技能寶石就切<b>毒蛇打擊</b>。對硬怪先鋪彈片陷阱再刺。</span></label></li>
     <li class="step" data-k="a1-1"><label><input type="checkbox"><span class="tx">在 Clearfell 擊敗 <em class="bs">Beira of the Rotten Pack</em>，拿永久 <b>+10% 冰冷抗性</b>。</span></label></li>
-    <li class="step" data-k="a1-contagion-knives"><label><input type="checkbox"><span class="tx">經過 Clearfell 的補給箱和鐵鏽之王時留意未切割技能寶石，依序補<b>瘟疫</b>與<b>虛空匕首</b>。到獵場後若匕首已能穩清，把強化資源集中給主武器。</span></label></li>
-    <li class="step" data-k="a1-passives"><label><input type="checkbox"><span class="tx">在 Hunting Grounds 打 <b>The Crowbell</b>，並在 Ogham Farmlands 找 <b>Una’s Lute</b>，各拿 2 點武器套組天賦點。玩保留技能的話可順路打 Freythorn 的 King in the Mists 拿精神。</span></label></li>
+    <li class="step" data-k="a1-contagion-knives"><label><input type="checkbox"><span class="tx">皆伐（Clearfell）的補給箱優先切 1 級<b>瘟疫</b>。下一顆合用的寶石切<b>虛空匕首</b>，原文安排在鐵鏽之王的 3 級寶石。</span></label></li>
+    <li class="step" data-k="a1-first-supports"><label><input type="checkbox"><span class="tx">沿路拿輔助寶石。葛瑞爾林女巫坩鍋安排<b>野性殘暴</b>、王妃墓支線寶箱安排<b>衰敗</b>，先給毒蛇打擊。獵場樹靈祭祀安排 <b>Conceal</b> 給暗影斗篷。這些地點是原文規劃，實際寶石掉落待確認。</span></label></li>
+    <li class="step" data-k="a1-passives"><label><input type="checkbox"><span class="tx">獵場打鴉鈴，農地找 Una 的魯特琴，各拿 2 點武器套組天賦點。獵場拿到合用的 3 級寶石先升毒蛇打擊。</span></label></li>
     <li class="step" data-k="a1-4"><label><input type="checkbox"><span class="tx">在 Clearfell 治療 <b>The Hooded One</b> 後找 Renly 接 <b>Finding the Forge</b>，完成以開通回收台。</span></label></li>
     <li class="step" data-k="a1-volley"><label><input type="checkbox"><span class="tx">想用毒雲清怪時，取得第三階技能寶石後切 <b>Pestilent Volley</b>，練習先上毒再丟飛刀。若先拿<b>夜之刃</b>，用小怪測一輪能不能清掉。</span></label></li>
-    <li class="tip">惡魔貓的沿路檢查點包括葛瑞爾林女巫的坩鍋、墓地支線與獵場樹靈祭祀，可留意輔助寶石。村莊麥田也可順路看看是否掉可切夜之刃的寶石。正式版掉落仍待確認。</li>
+    <li class="tip"><b>獵場後可選。</b>匕首傷害夠就停投資陷阱。原文提議用鴉鈴附近取得的寶石切猛撲（Pounce），把副武器套改成魔符來趕路。取得點與手感待確認，原本的陷阱也能留作起手。</li>
+    <li class="step" data-k="a1-spirit"><label><input type="checkbox"><span class="tx">到弗雷索恩打迷霧之王拿精魂。毒蛇打擊路線先試<b>病疫之難</b>，夜之刃路線可試<b>灰燼之捷</b>。</span></label></li>
+    <li class="step" data-k="a1-night-check"><label><input type="checkbox"><span class="tx">經過奧格姆農地時留意麥田圈的 4 級寶石，拿到就可試<b>夜之刃</b>。它需要伏擊後一輪帶走小怪才值得接手清圖。若目前傷害不足，繼續用毒蛇打擊配瘟疫。</span></label></li>
     <li class="step" data-k="a1-5"><label><input type="checkbox"><span class="tx">補冰抗與藥劑，擊敗 <em class="bs">Count Geonor</em> 後進入第二章。</span></label></li>
   </ul>
 </section>
@@ -177,8 +184,9 @@ a{color:var(--gold)}
   <h2>第二章 <small>拿第一次昇華</small><span class="chip"></span></h2>
   <ul class="steps">
     <li class="step" data-k="a2-trial"><label><input type="checkbox"><span class="tx">從 <b>Balbala</b> 取得試煉資格後完成<b>賽克馬斯試煉</b>，選刺客並朝 <b>Lethal Venom</b> 點。Rattlecage 首殺會掉未切割精神寶石。1.0 中 Ward 承受的傷害也會扣榮譽。</span></label></li>
+    <li class="step" data-k="a2-dagger-links"><label><input type="checkbox"><span class="tx">拿到第一顆<b>低階工匠石</b>就開毒蛇打擊插槽。原文猜測工匠石在泰坦谷聯盟事件，沿路遇到就看掉落。章首商隊營地的箱子也可順手查看，有合用的輔助就補給主攻或虛空匕首。</span></label></li>
+    <li class="step" data-k="a2-whispers"><label><input type="checkbox"><span class="tx">第一顆 5 級技能寶石可切<b>詛咒者低語</b>。伏擊前在潛行中先喊，接毒蛇打擊。</span></label></li>
     <li class="step" data-k="a2-1"><label><input type="checkbox"><span class="tx">在 Keth 擊敗 <em class="bs">Kabala</em>，拿 2 點武器套組天賦點。</span></label></li>
-    <li class="step" data-k="a2-dagger-links"><label><input type="checkbox"><span class="tx">留意章首商隊營地的箱子，有輔助就先補毒蛇打擊。拿到第一顆<b>低階工匠石</b>優先開毒蛇打擊插槽。第五階技能寶石可切<b>詛咒者低語</b>。</span></label></li>
     <li class="step" data-k="a2-2"><label><input type="checkbox"><span class="tx">在 Spires of Deshar 啟動 <b>Sisters of Garukhan</b> 神龕，拿永久 <b>+10% 閃電抗性</b>。</span></label></li>
     <li class="step" data-k="a2-3"><label><input type="checkbox"><span class="tx">打 <em class="bs">Jamanra</em> 前補閃電抗性、換匕首並更新藥劑。打完進第三章。</span></label></li>
   </ul>
@@ -188,8 +196,9 @@ a{color:var(--gold)}
   <h2>第三章 <small>補精神與第二次昇華</small><span class="chip"></span></h2>
   <ul class="steps">
     <li class="step" data-k="a3-1"><label><input type="checkbox"><span class="tx">擊敗 <em class="bs">Ignagduk</em>，拿永久 <b>+30 精神（Spirit）</b>。</span></label></li>
-    <li class="tip">精魂增加後，先確認病疫之難的覆蓋與手感。黃昏契約是原文的測試選項，等暴擊率和正式版效果明朗再考慮。</li>
+    <li class="tip">霧沼女巫打完後，若共 60 精魂，原文建議可測黃昏契約，但需要看目前暴擊率與實際表現。病疫之難可繼續當毒傷清怪的起手選擇。</li>
     <li class="step" data-k="a3-rewards"><label><input type="checkbox"><span class="tx">順路找 <b>Blackjaw</b> 拿火抗，打 <b>Mighty Silverfist</b> 並交 <b>Sacrificial Heart</b> 拿天賦點。</span></label></li>
+    <li class="step" data-k="a3-check-links"><label><input type="checkbox"><span class="tx">離開第三章前檢查主攻串法：毒蛇打擊有野性殘暴、衰敗與致命毒藥可試。進王房前確認暗影斗篷、虛空匕首和詛咒者低語都在熱鍵上。</span></label></li>
     <li class="step" data-k="a3-trial"><label><input type="checkbox"><span class="tx">完成<b>混沌試煉</b>拿第二組昇華點，朝 <b>Reaper’s Touch</b> 點。</span></label></li>
     <li class="step" data-k="a3-4"><label><input type="checkbox"><span class="tx">完成第三章主線並擊敗 <b>Doryani</b>，前往第四章。</span></label></li>
   </ul>
@@ -197,6 +206,7 @@ a{color:var(--gold)}
 
 <section id="a4">
   <h2>第四章 <small>Kingsmarch 與群島</small><span class="chip"></span></h2>
+  <p class="note">惡魔貓的純匕首篇到第三章為止。前四章迷路時可查他的<a href="https://devilcatpoe.com/starter/campaign-walkthrough">章節跑法</a>，這份參考以 0.5 編寫。1.0 第四章結束後跟主線前往第五章。</p>
   <ul class="steps">
     <li class="step" data-k="a4-1"><label><input type="checkbox"><span class="tx">從 Kingsmarch 出發，依任務標記推進各島與 <b>Third Edict</b> 主線。</span></label></li>
     <li class="step" data-k="a4-3"><label><input type="checkbox"><span class="tx">用世界地圖的任務圖示回收順路的天賦點與永久加成。換下低物傷匕首並補齊元素抗性。</span></label></li>
@@ -232,6 +242,9 @@ a{color:var(--gold)}
 
 <section id="src">
   <h2>來源</h2>
+  <a class="btnlink" href="https://devilcatpoe.com/starter/campaign-walkthrough">惡魔貓前四章路線參考</a>
+  <a class="btnlink" href="https://devilcatpoe.com/builds/demoncat-freezing-trap-assassin-leveling">惡魔貓純陷阱備選</a>
+  <a class="btnlink" href="https://poe2db.tw/us/passive-skill-tree/">PoE2DB 1.0 天賦樹</a>
   <a class="btnlink" href="https://devilcatpoe.com/builds/demoncat-viper-strike-assassin-leveling">惡魔貓 1.0 毒蛇打擊純匕首規劃</a>
   <a class="btnlink" href="https://devilcatpoe.com/starter/leveling-tips">惡魔貓拓荒技巧</a>
   <a class="btnlink" href="https://poe2db.tw/us/Ethereal_Knives">PoE2DB 虛空匕首</a>
@@ -246,7 +259,7 @@ a{color:var(--gold)}
 </section>
 
 <footer>
-  <p>最後核對 2026 年 12 月 8 日 · 適用 1.0.0 正式版開荒</p>
+  <p>最後核對 2026 年 12 月 11 日 · 適用 1.0.0 正式版開荒</p>
 </footer>
 
 </div>
