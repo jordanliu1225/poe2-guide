@@ -31,7 +31,7 @@ nav.top .in::-webkit-scrollbar{display:none}
 nav.top a{color:var(--dim);text-decoration:none;font-size:.88rem;padding:4px 10px;border-radius:6px;white-space:nowrap;border:1px solid transparent}
 nav.top a:hover{color:var(--gold);border-color:var(--line)}
 section{margin-top:34px;scroll-margin-top:64px}
-h3[id]{scroll-margin-top:64px}
+h3[id],tr[id]{scroll-margin-top:64px}
 h2{color:var(--gold);font-size:1.3rem;border-left:4px solid var(--gold-dim);padding-left:12px;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
 h2 small{color:var(--dim);font-size:.85rem;font-weight:400}
 h2 .chip{margin-left:auto;font-size:.78rem;color:var(--dim);border:1px solid var(--line);border-radius:20px;padding:1px 10px;font-weight:400}
@@ -97,6 +97,7 @@ a{color:var(--gold)}
 <nav class="top" aria-label="攻略章節"><div class="in">
   <a href="#assassin">刺客配法</a>
   <a href="#dagger-start">匕首開荒流程</a>
+  <a href="#night-blade">夜之刃流派</a>
   <a href="#prep">裝備與天賦</a>
   <a href="#tips">拓荒技巧</a>
   <a href="#a1">A1</a><a href="#a2">A2</a><a href="#a3">A3</a><a href="#a4">A4</a><a href="#a5">A5</a><a href="#a6">A6</a>
@@ -128,6 +129,8 @@ a{color:var(--gold)}
     <li class="gem"><b>打王。</b>開打前先用彈片陷阱鋪穿刺，開斗篷後以毒蛇打擊伏擊。下一輪等出招空檔，進潛行後先用虛空匕首補穿刺，再用毒蛇打擊破隱。小怪少的王戰要留時間走位與等冷卻。</li>
   </ul>
 
+  <p class="note">想把清怪主力換成夜之刃，可以參考<a href="#night-blade">小波的夜之刃流派</a>，打王仍以毒蛇打擊為主。</p>
+
   <h3>第一到三章輔助寶石</h3>
   <div class="tablebox"><table>
     <tr><th scope="col">技能</th><th scope="col">先裝什麼</th></tr>
@@ -138,12 +141,36 @@ a{color:var(--gold)}
   </table></div>
   <p class="note">寶石切錯可以找 The Hooded One 花金幣重塑可重塑的技能或輔助寶石。</p>
 
-  <h3>刺客昇華順序</h3>
+  <h3 id="poison-ascendancy">刺客昇華順序</h3>
   <ol class="plain">
     <li><b>第一組 → Lethal Venom。</b>強化毒傷結算，讓到期的普通毒有機會轉為 Necrotic Poison。12 月 11 日釋出的天賦資料與早期預覽有差異，點之前看遊戲內提示。若仍限制同一目標只能有一層普通毒，加普通毒上限的輔助就先留給其他配法。</li>
     <li><b>第二組 → Reaper’s Touch。</b>提供對高稀有度敵人的傷害與擊殺後的清圖收益。無小怪的王戰以自身上毒循環為主。</li>
     <li><b>後續 → 優先考慮 Elusive Shade。</b>如果進出近戰常被打斷，就先評估它提供的 Into the Shadows。剩餘點數依正式版樹上的連線與實際手感調整。</li>
   </ol>
+</section>
+
+<section id="night-blade">
+  <h2>夜之刃開荒 <small>Blade of Night 清圖・毒蛇打擊打王</small></h2>
+  <p class="note">以下整理自 <a href="https://www.bilibili.com/opus/1280254039317020672">ksc小波的匕首拓荒攻略</a>（<time datetime="2026-12-11">2026 年 12 月 11 日</time>，持續更新）。這套配法把輔助寶石分給清圖和打王兩組技能，適合夜之刃已能穩定清怪時切換。</p>
+
+  <h3>清怪與打王</h3>
+  <ul class="steps">
+    <li class="gem"><b>清怪。</b>先在怪群邊緣開暗影斗篷（Shroud），留出衝刺距離，再用夜之刃伏擊。碰到較硬的怪群，先從潛行中丟虛空匕首鋪穿刺，再用夜之刃收掉。</li>
+    <li class="gem"><b>打王。</b>用夜之刃起手後，開斗篷拉開距離。趁潛行用虛空匕首疊穿刺，接詛咒者低語（Whispers of the Damned），回身用毒蛇打擊上毒，最後用 Pestilent Volley 收尾。</li>
+  </ul>
+
+  <h3>前三章寶石與工匠石</h3>
+  <div class="tablebox"><table>
+    <tr><th scope="col">進度</th><th scope="col">配法</th></tr>
+    <tr id="night-blade-a1"><td><a href="#a1">第一章</a></td><td>開局沿用斗篷與毒蛇打擊，可用彈片陷阱過渡。夜之刃拿到後配 Lightning Attunement、Innervate。毒蛇打擊先用 Escalating Poison，有空位再加 Concentrated Area。虛空匕首用 Brutality I，之後補 Retreat I。</td></tr>
+    <tr id="night-blade-a2"><td><a href="#a2">第二章</a></td><td>斗篷保留 Conceal，有空位再加 Second Wind I。虛空匕首有 Brutality II 就替換第一階版本。</td></tr>
+    <tr id="night-blade-a3"><td><a href="#a3">第三章／進輿圖前</a></td><td>低階工匠石依序優先開毒蛇打擊、虛空匕首、夜之刃的第三個輔助插槽，分別補 Deadly Poison I、Deliberation、Magnified Area I。清圖用的閃電之捷可搭 Elemental Armament I。</td></tr>
+  </table></div>
+  <p class="note">有 100 精魂後，原作者列出 Grim Bargain 供測試，需保留 60 精魂，輔助串法仍待確認。</p>
+
+  <h3>昇華與買裝</h3>
+  <p>小波的刺客先取 Reaper’s Touch 強化清圖，後續考慮 Prospero’s Blade、Soul Collector 與 Elusive Shade。若目前主要靠毒蛇打擊打王，前面的<a href="#poison-ascendancy">毒傷優先昇華</a>也可沿用。</p>
+  <p class="note">買裝先比匕首物傷，再評估閃電點傷。手套與戒指看點傷並補抗性，鞋先找跑速，項鍊可找近戰技能等級與精魂。<a href="https://www.bilibili.com/opus/1051509939461160960">原文引用的交易搜尋整理</a></p>
 </section>
 
 <section id="prep">
@@ -169,6 +196,7 @@ a{color:var(--gold)}
 
 <section id="a1">
   <h2>第一章 <small>從 Shroud 與 Viper Strike 起手</small><span class="chip"></span></h2>
+  <p class="note">走夜之刃清圖可對照<a href="#night-blade-a1">本章寶石與工匠石配法</a>。</p>
   <ul class="steps">
     <li class="step" data-k="a1-shadow"><label><input type="checkbox"><span class="tx">河岸拿暗影斗篷和起手陷阱武器，進城從倫利（Renly）取得第一顆技能寶石就切<b>毒蛇打擊</b>。對硬怪先鋪彈片陷阱再刺。</span></label></li>
     <li class="step" data-k="a1-1"><label><input type="checkbox"><span class="tx">在 Clearfell 擊敗 <em class="bs">Beira of the Rotten Pack</em>，拿永久 <b>+10% 冰冷抗性</b>。</span></label></li>
@@ -186,6 +214,7 @@ a{color:var(--gold)}
 
 <section id="a2">
   <h2>第二章 <small>拿第一次昇華</small><span class="chip"></span></h2>
+  <p class="note">走夜之刃清圖可對照<a href="#night-blade-a2">本章寶石與工匠石配法</a>。</p>
   <ul class="steps">
     <li class="step" data-k="a2-trial"><label><input type="checkbox"><span class="tx">從 <b>Balbala</b> 取得試煉資格後完成<b>賽克馬斯試煉</b>，選刺客並朝 <b>Lethal Venom</b> 點。Rattlecage 首殺會掉未切割精神寶石。1.0 中 Ward 承受的傷害也會扣榮譽。</span></label></li>
     <li class="step" data-k="a2-dagger-links"><label><input type="checkbox"><span class="tx">拿到第一顆<b>低階工匠石</b>就開毒蛇打擊插槽。原文猜測工匠石在泰坦谷聯盟事件，沿路遇到就看掉落。章首商隊營地的箱子也可順手查看，有合用的輔助就補給主攻或虛空匕首。</span></label></li>
@@ -198,6 +227,7 @@ a{color:var(--gold)}
 
 <section id="a3">
   <h2>第三章 <small>補精神與第二次昇華</small><span class="chip"></span></h2>
+  <p class="note">走夜之刃清圖可對照<a href="#night-blade-a3">本章寶石與工匠石配法</a>。</p>
   <ul class="steps">
     <li class="step" data-k="a3-1"><label><input type="checkbox"><span class="tx">擊敗 <em class="bs">Ignagduk</em>，拿永久 <b>+30 精神（Spirit）</b>。</span></label></li>
     <li class="tip">霧沼女巫打完後，若共 60 精魂，原文建議可測黃昏契約，但需要看目前暴擊率與實際表現。病疫之難可繼續當毒傷清怪的起手選擇。</li>
@@ -246,6 +276,7 @@ a{color:var(--gold)}
 
 <section id="src">
   <h2>來源</h2>
+  <a class="btnlink" href="https://www.bilibili.com/opus/1280254039317020672">ksc小波｜刺客匕首拓荒攻略</a>
   <a class="btnlink" href="https://devilcatpoe.com/starter/campaign-walkthrough">惡魔貓前四章路線參考</a>
   <a class="btnlink" href="https://devilcatpoe.com/builds/demoncat-freezing-trap-assassin-leveling">惡魔貓純陷阱備選</a>
   <a class="btnlink" href="https://poe2db.tw/us/passive-skill-tree/">PoE2DB 1.0 天賦樹</a>
